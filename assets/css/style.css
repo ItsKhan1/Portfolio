@@ -553,43 +553,284 @@ section {
 }
 
 /*--------------------------------------------------------------
-# Akills
+# Skills
 --------------------------------------------------------------*/
+.skills .section-title p {
+  color: #728394;
+  font-size: 15px;
+  line-height: 1.7;
+  max-width: 720px;
+  margin: 0 auto;
+}
+
+.skills .skills-content {
+  margin-top: 10px;
+}
+
 .skills .progress {
-  height: 60px;
+  height: auto;
   display: block;
-  background: none;
-  border-radius: 0;
+  background: #fff;
+  border: 1px solid #edf2f7;
+  border-radius: 8px;
+  padding: 18px 18px 20px;
+  margin-bottom: 18px;
+  box-shadow: 0 10px 28px rgba(69, 80, 91, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.skills .progress:hover {
+  transform: translateY(-4px);
+  border-color: #d8e9f8;
+  box-shadow: 0 18px 38px rgba(5, 99, 187, 0.1);
 }
 
 .skills .progress .skill {
-  padding: 10px 0;
+  padding: 0 0 13px;
   margin: 0;
-  text-transform: uppercase;
-  display: block;
+  text-transform: none;
+  display: flex;
+  align-items: center;
+  gap: 9px;
   font-weight: 600;
   font-family: "Poppins", sans-serif;
   color: #45505b;
+  letter-spacing: 0;
+  line-height: 1.35;
+}
+
+.skills .progress .skill > i:not(.val) {
+  width: 34px;
+  height: 34px;
+  flex: 0 0 34px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: #0563bb;
+  background: #eef7ff;
+  border-radius: 50%;
+  font-size: 18px;
 }
 
 .skills .progress .skill .val {
-  float: right;
+  margin-left: auto;
+  color: #0563bb;
+  background: #eef7ff;
+  border-radius: 999px;
+  padding: 4px 9px;
+  font-size: 12px;
+  font-weight: 700;
   font-style: normal;
 }
 
 .skills .progress-bar-wrap {
-  background: #f2f3f5;
+  background: #eef2f6;
+  border-radius: 999px;
+  height: 10px;
+  overflow: hidden;
 }
 
 .skills .progress-bar {
   width: 1px;
   height: 10px;
   transition: 0.9s;
-  background-color: #05bb5a;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #0563bb 0%, #11dbcf 100%);
 }
 .skills
 {
     padding-bottom: 0px;
+}
+
+@media (max-width: 576px) {
+  .skills .progress {
+    padding: 16px;
+  }
+
+  .skills .progress .skill {
+    font-size: 13px;
+  }
+
+  .skills .progress .skill > i:not(.val) {
+    width: 30px;
+    height: 30px;
+    flex-basis: 30px;
+    font-size: 16px;
+  }
+}
+
+/* Skill category cards */
+.skills .lang-strip {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 0 auto 34px;
+}
+
+.skills .lang-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Poppins", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: #728394;
+  margin-right: 6px;
+}
+
+.skills .lang-label i {
+  font-size: 16px;
+  color: #0563bb;
+}
+
+.skills .lang-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  color: #45505b;
+  background: #fff;
+  border: 1px solid #e6edf4;
+  border-radius: 999px;
+  padding: 8px 18px 8px 12px;
+  box-shadow: 0 6px 18px rgba(69, 80, 91, 0.06);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.skills .lang-pill i {
+  font-size: 22px;
+}
+
+.skills .lang-pill:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 26px rgba(5, 99, 187, 0.12);
+}
+
+.skills .skill-card {
+  --accent: #0563bb;
+  position: relative;
+  width: 100%;
+  background: #fff;
+  border: 1px solid #edf2f7;
+  border-radius: 12px;
+  padding: 24px 22px 24px;
+  margin-bottom: 24px;
+  overflow: hidden;
+  box-shadow: 0 10px 30px rgba(69, 80, 91, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.skills .skill-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--accent), color-mix(in srgb, var(--accent) 35%, #11dbcf));
+}
+
+.skills .skill-card::after {
+  content: "";
+  position: absolute;
+  top: -60px;
+  right: -60px;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 12%, transparent) 0%, transparent 70%);
+  pointer-events: none;
+}
+
+.skills .skill-card:hover {
+  transform: translateY(-6px);
+  border-color: color-mix(in srgb, var(--accent) 25%, #edf2f7);
+  box-shadow: 0 22px 44px color-mix(in srgb, var(--accent) 16%, transparent);
+}
+
+.skills .skill-card-head {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 18px;
+}
+
+.skills .skill-icon {
+  width: 48px;
+  height: 48px;
+  flex: 0 0 48px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 14px;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 11%, #fff);
+  font-size: 24px;
+  transition: transform 0.3s ease, background 0.3s ease, color 0.3s ease;
+}
+
+.skills .skill-card:hover .skill-icon {
+  transform: rotate(-6deg) scale(1.05);
+  color: #fff;
+  background: var(--accent);
+}
+
+.skills .skill-card h4 {
+  font-family: "Poppins", sans-serif;
+  font-size: 16px;
+  font-weight: 600;
+  color: #2c3a47;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.skills .skill-card small {
+  font-size: 12px;
+  color: #8a97a5;
+}
+
+.skills .skill-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+
+.skills .skill-tags span {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #3d4f60;
+  background: #f5f8fb;
+  border: 1px solid #e6edf4;
+  border-radius: 999px;
+  padding: 4px 11px;
+  line-height: 1.5;
+  transition: color 0.25s ease, background 0.25s ease, border-color 0.25s ease;
+}
+
+.skills .skill-card:hover .skill-tags span {
+  border-color: color-mix(in srgb, var(--accent) 22%, #e6edf4);
+}
+
+.skills .skill-tags span:hover {
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 8%, #fff);
+}
+
+@media (max-width: 576px) {
+  .skills .lang-label {
+    width: 100%;
+    justify-content: center;
+    margin: 0 0 2px;
+  }
+
+  .skills .lang-pill {
+    font-size: 13px;
+    padding: 6px 14px 6px 10px;
+  }
 }
 
 /*--------------------------------------------------------------
