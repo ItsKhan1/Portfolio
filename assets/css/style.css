@@ -659,6 +659,261 @@ section {
   }
 }
 
+
+/* Experience timeline */
+.experience .timeline {
+  position: relative;
+  max-width: 980px;
+  margin: 0 auto;
+  padding-left: 34px;
+}
+.experience .timeline::before {
+  content: "";
+  position: absolute;
+  left: 21px;
+  top: 8px;
+  bottom: 8px;
+  width: 3px;
+  border-radius: 3px;
+  background: linear-gradient(180deg, #0563bb, #e80368, #0aa79c, #6f42c1, #d99a00);
+  opacity: 0.35;
+}
+.experience .tl-item {
+  position: relative;
+  padding-left: 40px;
+  margin-bottom: 28px;
+}
+.experience .tl-item:last-child { margin-bottom: 0; }
+.experience .tl-dot {
+  position: absolute;
+  left: -34px;
+  top: 22px;
+  width: 46px;
+  height: 46px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  color: var(--accent);
+  background: #fff;
+  border: 2px solid color-mix(in srgb, var(--accent) 35%, #fff);
+  box-shadow: 0 6px 18px color-mix(in srgb, var(--accent) 18%, transparent);
+  z-index: 1;
+  transition: all 0.3s ease;
+}
+.experience .tl-item:hover .tl-dot {
+  background: var(--accent);
+  color: #fff;
+  transform: rotate(-6deg) scale(1.05);
+}
+.experience .tl-card {
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+  border: 1px solid #e6edf4;
+  border-radius: 16px;
+  padding: 26px 28px 22px;
+  box-shadow: 0 10px 30px rgba(69, 80, 91, 0.07);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.experience .tl-card::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 0;
+  width: 4px;
+  background: linear-gradient(180deg, var(--accent), color-mix(in srgb, var(--accent) 30%, #fff));
+}
+.experience .tl-card::after {
+  content: "";
+  position: absolute;
+  top: -70px;
+  right: -70px;
+  width: 190px;
+  height: 190px;
+  border-radius: 50%;
+  background: radial-gradient(circle, color-mix(in srgb, var(--accent) 12%, transparent), transparent 70%);
+  pointer-events: none;
+}
+.experience .tl-item:hover .tl-card {
+  transform: translateY(-4px);
+  box-shadow: 0 16px 40px color-mix(in srgb, var(--accent) 14%, rgba(69, 80, 91, 0.08));
+}
+.experience .tl-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 16px;
+  flex-wrap: wrap;
+  margin-bottom: 14px;
+}
+.experience .tl-head h3 {
+  font-family: "Poppins", sans-serif;
+  font-size: 19px;
+  font-weight: 700;
+  color: #2c3a47;
+  margin: 0 0 6px;
+}
+.experience .tl-org {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: var(--accent);
+}
+.experience .tl-meta {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 6px;
+  font-size: 13px;
+  color: #728394;
+}
+.experience .tl-meta span {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.experience .tl-meta .tl-badge {
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  text-transform: uppercase;
+  color: #fff;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  padding: 3px 10px;
+  border-radius: 999px;
+  box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.15);
+}
+.experience .tl-label {
+  display: inline-block;
+  font-family: "Poppins", sans-serif;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, #fff);
+  padding: 3px 10px;
+  border-radius: 999px;
+  margin-bottom: 10px;
+}
+.experience .tl-group {
+  background: #f8fafc;
+  border: 1px solid #eef2f6;
+  border-radius: 12px;
+  padding: 14px 18px 4px;
+  margin-bottom: 12px;
+}
+.experience .tl-group h5 {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-family: "Poppins", sans-serif;
+  font-size: 15px;
+  font-weight: 600;
+  color: #2c3a47;
+  margin: 0 0 10px;
+}
+.experience .tl-group h5 > i { color: var(--accent); font-size: 18px; }
+.experience .tl-link {
+  margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--accent);
+  border: 1px solid color-mix(in srgb, var(--accent) 30%, #fff);
+  border-radius: 999px;
+  padding: 3px 10px;
+  transition: all 0.2s ease;
+}
+.experience .tl-link:hover { background: var(--accent); color: #fff; }
+.experience .tl-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 12px;
+}
+.experience .tl-card li {
+  position: relative;
+  padding-left: 20px;
+  margin-bottom: 9px;
+  font-size: 14.5px;
+  line-height: 1.6;
+  color: #45505b;
+}
+.experience .tl-card li::before {
+  content: "";
+  position: absolute;
+  left: 2px;
+  top: 9px;
+  width: 7px;
+  height: 7px;
+  border-radius: 2px;
+  transform: rotate(45deg);
+  background: var(--accent);
+  opacity: 0.75;
+}
+.experience .tl-card li strong { color: #2c3a47; font-weight: 600; }
+.experience .tl-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 14px;
+}
+.experience .tl-metrics div {
+  flex: 1 1 180px;
+  background: color-mix(in srgb, var(--accent) 8%, #fff);
+  border: 1px solid color-mix(in srgb, var(--accent) 22%, #fff);
+  border-radius: 12px;
+  padding: 10px 14px;
+}
+.experience .tl-metrics strong {
+  display: block;
+  font-family: "Poppins", sans-serif;
+  font-size: 22px;
+  font-weight: 700;
+  color: var(--accent);
+  line-height: 1.2;
+}
+.experience .tl-metrics span { font-size: 13px; color: #5f6f7e; }
+.experience .tl-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+  padding-top: 12px;
+  border-top: 1px dashed #e3e9ef;
+}
+.experience .tl-tags span {
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #45505b;
+  background: #f3f6f9;
+  border: 1px solid #e6edf4;
+  border-radius: 999px;
+  padding: 4px 11px;
+  transition: all 0.2s ease;
+}
+.experience .tl-tags span:hover {
+  color: #fff;
+  background: var(--accent);
+  border-color: var(--accent);
+}
+@media (max-width: 767px) {
+  .experience .timeline { padding-left: 18px; }
+  .experience .timeline::before { left: 8px; }
+  .experience .tl-item { padding-left: 26px; }
+  .experience .tl-dot { left: -28px; top: 18px; width: 38px; height: 38px; font-size: 18px; border-radius: 11px; }
+  .experience .tl-card { padding: 20px 18px 16px; }
+  .experience .tl-head h3 { font-size: 17px; }
+  .experience .tl-meta { align-items: flex-start; }
+  .experience .tl-link { margin-left: 0; }
+}
+
 /* Skill category cards */
 .skills .lang-strip {
   display: flex;

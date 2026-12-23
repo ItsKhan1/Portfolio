@@ -4,11 +4,22 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Rafaqat's Portfolio</title>
+  <title>Rafaqat Khan | Senior Full-Stack AI Engineer &amp; AI Solution Architect</title>
 
   <!-- Meta Info -->
-  <meta name="description" content="Rafaqat Khan's portfolio - AI/ML Developer">
-  <meta name="keywords" content="Rafaqat, Portfolio, Data Scientist, NLP, AI, ML, Resume">
+  <meta name="description" content="Rafaqat Khan, Senior Full-Stack AI Engineer and AI Solution Architect. AI agents, RAG, LLM document intelligence, computer vision and full-stack AI products, from discovery to production.">
+  <meta name="keywords" content="Rafaqat Khan, Portfolio, Full-Stack AI Engineer, AI Solution Architect, AI Agents, RAG, LLM, Computer Vision, FastAPI, React, Next.js">
+  <meta name="author" content="Rafaqat Khan">
+  <meta name="theme-color" content="#0563bb">
+
+  <!-- Social link preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://itskhan1.github.io/Portfolio/">
+  <meta property="og:title" content="Rafaqat Khan | Senior Full-Stack AI Engineer">
+  <meta property="og:description" content="AI agents, RAG, LLM document intelligence, computer vision and full-stack AI products, from discovery to production.">
+  <meta property="og:image" content="https://itskhan1.github.io/Portfolio/assets/img/profile.png">
+  <meta name="twitter:card" content="summary">
+  <link rel="canonical" href="https://itskhan1.github.io/Portfolio/">
 
   <!-- Favicons -->
   <link rel="icon" href="assets/img/favicon.png">
@@ -72,6 +83,7 @@
       <ul>
         <li><a href="#hero" class="nav-link scrollto active"><i class="bx bx-home"></i> <span>Home</span></a></li>
         <li><a href="#about" class="nav-link scrollto"><i class="bx bx-user"></i> <span>About</span></a></li>
+        <li><a href="#experience" class="nav-link scrollto"><i class="bx bx-briefcase-alt-2"></i> <span>Experience</span></a></li>
         <li><a href="#services" class="nav-link scrollto"><i class="bx bx-folder"></i> <span>Projects</span></a></li>
         <!-- <li><a href="#resume" class="nav-link scrollto"><i class="bx bx-file-blank"></i> <span>Resume</span></a></li> -->
         <li><a href="#portfolio" class="nav-link scrollto"><i class="bx bx-award"></i> <span>Certificates</span></a></li>
@@ -88,25 +100,29 @@
       <h1 class="display-4 fw-bold mb-2" style="font-size: clamp(2rem, 6vw, 3.5rem);">Rafaqat Khan</h1>
       
       <p class="lead" style="font-size: clamp(1rem, 3.5vw, 1.5rem);">
-        <span class="typed" data-typed-items="Data Scientist, ML/DL, Natural Language Processing, GenAI, AI Automation, AI Agents"></span>
+        <span class="typed" data-typed-items="Senior Full-Stack AI Engineer, AI Solution Architect, AI Agents &amp; RAG, Computer Vision, LLM Document Intelligence"></span>
       </p>
   
       <div class="social-links d-flex justify-content-center align-items-center flex-wrap gap-3 mt-3">
-        <a href="https://github.com/ItsKhan1" class="social-icon" target="_blank" aria-label="GitHub">
+        <a href="https://github.com/ItsKhan1" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
           <i class="bx bxl-github fs-4"></i>
         </a>
-        <a href="https://www.linkedin.com/in/rafaqatkhan/" class="social-icon" target="_blank" aria-label="LinkedIn">
+        <a href="https://www.linkedin.com/in/rafaqatkhan/" class="social-icon" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
           <i class="bx bxl-linkedin fs-4"></i>
         </a>
-        <a href="https://leetcode.com/u/khanrafaqat608/" target="_blank" aria-label="LeetCode">
-          <img src="https://upload.wikimedia.org/wikipedia/commons/1/19/LeetCode_logo_black.png" alt="LeetCode" style="width:24px; height:24px;">
+        <a href="https://leetcode.com/u/khanrafaqat608/" target="_blank" rel="noopener noreferrer" aria-label="LeetCode">
+          <img src="assets/icons/leetcode.png" alt="LeetCode" style="width:24px; height:24px;">
         </a>
-        <a href="https://medium.com/@khanrafaqat608" target="_blank" aria-label="Medium">
-          <img src="https://cdn-icons-png.flaticon.com/512/2111/2111505.png" alt="Medium" style="width:22px; height:22px;">
+        <a href="https://medium.com/@khanrafaqat608" target="_blank" rel="noopener noreferrer" aria-label="Medium">
+          <img src="assets/icons/medium.png" alt="Medium" style="width:22px; height:22px;">
         </a>
-        <a href="https://www.kaggle.com/rafaqatkhan608" target="_blank" aria-label="Kaggle">
+        <a href="https://www.kaggle.com/rafaqatkhan608" target="_blank" rel="noopener noreferrer" aria-label="Kaggle">
           <img src="assets/icons/kaggle.png" alt="Kaggle" style="width:24px; height:24px;">
         </a>
+      </div>
+      <div class="hero-cta d-flex justify-content-center flex-wrap gap-3 mt-4">
+        <a href="#services" class="hero-btn hero-btn-primary scrollto"><i class="bx bx-folder-open"></i> View projects</a>
+        <a href="assets/img/rafaqat_khan_resume.pdf" download class="hero-btn hero-btn-outline"><i class="bx bx-download"></i> Resume</a>
       </div>
     </div>
   
@@ -128,6 +144,38 @@
   
       #hero img:hover {
         transform: scale(1.2);
+      }
+      #hero .hero-cta { padding-left: 600px; }
+      @media (max-width: 768px) { #hero .hero-cta { padding-left: 0; } }
+      #hero .hero-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        padding: 10px 24px;
+        border-radius: 999px;
+        font-size: 15px;
+        font-weight: 500;
+        transition: all 0.3s ease;
+      }
+      #hero .hero-btn-primary {
+        background: #1d66a6;
+        color: #fff;
+        border: 1px solid #1d66a6;
+        box-shadow: 0 8px 20px rgba(29, 102, 166, 0.25);
+      }
+      #hero .hero-btn-primary:hover {
+        background: #0a58ca;
+        transform: translateY(-2px);
+      }
+      #hero .hero-btn-outline {
+        background: rgba(255, 255, 255, 0.8);
+        color: #1d66a6;
+        border: 1px solid #1d66a6;
+      }
+      #hero .hero-btn-outline:hover {
+        background: #1d66a6;
+        color: #fff;
+        transform: translateY(-2px);
       }
   
       @media (max-width: 576px) {
@@ -151,13 +199,182 @@
         <div class="section-title">
           <h2>About</h2>
           <div class = "row">
-          <img src="assets/img/profile.png" style="width:22%;margin-left: 2%;">
+          <img src="assets/img/profile.png" alt="Rafaqat Khan" style="width:22%;margin-left: 2%;">
           <p class="me" style="width:70%; margin: 0 0; text-align: justify; font-family: 'Inter', 'Segoe UI', 'Roboto', sans-serif; font-size: 1rem; line-height: 1.4;">    
             I'm a Senior Full-Stack AI Engineer and AI Solution Architect who takes AI products from client discovery to production. My path started in data science, with NLP, text classification and document intelligence, and grew into owning complete products: Python and FastAPI services, TypeScript front ends in React and Next.js, PostgreSQL data layers, background workers, and cloud deployment on AWS, GCP and Azure. Today I lead delivery end to end, from stakeholder scoping and architecture decisions to the hands-on build, rollout and adoption. I have shipped AI agents and multi-agent workflows, RAG assistants, LLM document intelligence, computer vision pipelines that read construction drawings, real-time voice agents, and a multi-tenant mortgage lending platform with its own agentic AI layer.<br><br> What drives me is making AI dependable, not just impressive. I build guardrails, evaluations and human-in-the-loop review into every system, and I care about the trade-offs that decide whether it holds up in production: latency, privacy, cost, and how a team will actually use it. I work closely with clients across the US, Canada, the Middle East and Brazil, running discovery and demos, turning feedback into scoped releases, and tracing production issues to their root cause with real data. Whether the work is an LLM agent, a segmentation model or a full-stack SaaS feature, my goal stays the same: turn complexity into clarity, ship solutions that solve real problems, and keep growing one project, one system, and one insight at a time.</p>
             </div>  
         </div>    
       </div>
     </section><!-- End About Section -->
+
+    <!-- ======= Experience Section ======= -->
+    <section id="experience" class="experience section-bg">
+      <div class="container" data-aos="fade-up">
+
+        <div class="section-title">
+          <h2>Experience</h2>
+          <p>From data science to leading full-stack AI products end to end, for clients in the US, Canada, the Middle East and Brazil.</p>
+        </div>
+
+        <div class="timeline">
+
+          <!-- Ccript – Neurologics -->
+          <div class="tl-item" style="--accent: #0563bb;" data-aos="fade-up">
+            <div class="tl-dot"><i class="bx bx-briefcase-alt-2"></i></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>AI Solution Architect / Senior Full-Stack AI Engineer</h3>
+                  <div class="tl-org"><i class="bx bx-buildings"></i> Ccript – Neurologics</div>
+                </div>
+                <div class="tl-meta">
+                  <span class="tl-badge">Current</span>
+                  <span><i class="bx bx-calendar"></i> Jan 2026 – Present</span>
+                  <span><i class="bx bx-map"></i> Remote (United States)</span>
+                </div>
+              </div>
+
+              <div class="tl-group">
+                <h5><i class="bx bx-scan"></i> AI quantity-takeoff platform <a href="takeoff-details.html" class="portfolio-details-lightbox tl-link" data-glightbox="type: external" title="Portfolio Details">View project <i class="bx bx-link-external"></i></a></h5>
+                <ul>
+                  <li>Joined as AI Solution Architect and <strong>led an AI quantity-takeoff platform</strong> for a construction client end to end, from discovery with its estimators to rollout, automating a manual takeoff that took 1–3 days per bid.</li>
+                  <li>Architected the CV pipeline: sheet classification, <strong>Mask2Former</strong> segmentation, <strong>RF-DETR</strong> symbol detection, OCR, scale calibration, with <strong>Gemini on Vertex AI</strong> reading finish schedules so each quantity ties to its specified product.</li>
+                  <li>Built the <strong>React/TypeScript</strong> canvas editor for human-in-the-loop corrections that recompute quantities instantly, and the async <strong>FastAPI</strong> backend with Redis GPU workers, live progress, PostgreSQL and Docker CI/CD.</li>
+                </ul>
+              </div>
+
+              <div class="tl-group">
+                <h5><i class="bx bx-building-house"></i> AI mortgage lending platform <a href="bevri-details.html" class="portfolio-details-lightbox tl-link" data-glightbox="type: external" title="Portfolio Details">View project <i class="bx bx-link-external"></i></a></h5>
+                <ul>
+                  <li>Now build a multi-tenant <strong>AI mortgage lending platform</strong> for US lenders: borrower application (URLA / Form 1003), LOS workflows, credit, income and employment verification, and e-signing with a full compliance audit trail (<strong>React, Next.js, Node.js, PostgreSQL, Prisma, Redis/BullMQ</strong>).</li>
+                  <li>Co-built the <strong>agentic AI layer</strong>: detectors that flag DTI issues and disclosure deadlines as human-in-the-loop review cards, a compliance-bounded document-chase agent, plain-language autopilot rules and outcome tracking.</li>
+                  <li>Shipped <strong>LLM document intelligence</strong> (classify, extract, auto-fill pay stubs, W-2s, bank statements) with Gemini, OpenAI and Claude on a platform secured with JWT, RBAC, tenant isolation and SSN encryption, deployed via <strong>Docker on Cloud Run</strong> with CI/CD, Sentry and ~2,500 test files per pull request.</li>
+                </ul>
+              </div>
+
+              <div class="tl-group">
+                <h5><i class="bx bx-bot"></i> Automation and client leadership</h5>
+                <ul>
+                  <li><strong>Led an AI automation program</strong> for a client that pulls data from multiple platforms and APIs, transforms and validates it with LLMs, runs the follow-up operations and sends scheduled stakeholder reports.</li>
+                  <li>Act as the <strong>client-facing technical lead</strong> across engagements: run discovery and demos, turn feedback into scoped releases, and own production support by tracing issues to root cause with real data.</li>
+                </ul>
+              </div>
+
+              <div class="tl-tags">
+                <span>Mask2Former</span><span>RF-DETR</span><span>Gemini on Vertex AI</span><span>React</span><span>TypeScript</span><span>Next.js</span><span>Node.js</span><span>FastAPI</span><span>PostgreSQL</span><span>Prisma</span><span>Redis/BullMQ</span><span>Cloud Run</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- NCRi -->
+          <div class="tl-item" style="--accent: #e80368;" data-aos="fade-up">
+            <div class="tl-dot"><i class="bx bx-phone-call"></i></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>AI Engineer</h3>
+                  <div class="tl-org"><i class="bx bx-buildings"></i> NCRi</div>
+                </div>
+                <div class="tl-meta">
+                  <span><i class="bx bx-calendar"></i> Aug 2025 – Jan 2026</span>
+                  <span><i class="bx bx-map"></i> Remote (Ontario, Canada)</span>
+                </div>
+              </div>
+              <ul>
+                <li><strong>Architected a real-time AI voice-agent platform</strong> for inbound customer calls with LLM intent detection, urgency classification and live sentiment analysis, automating routine calls end to end.</li>
+                <li>Designed skill-, priority-, availability- and SLA-based call routing with real-time summaries for live agents, reducing agent workload and first-response times.</li>
+                <li>Built an <strong>AI QA copilot</strong> over call audio and events for automated quality scoring, risk detection and compliance monitoring, turning operations policies into scoring rules with guardrails, observability and continuous evaluation.</li>
+                <li>Deployed and tuned <strong>on-premise LLMs</strong> for low-latency, privacy-preserving inference on sensitive call data, removing third-party API dependency.</li>
+              </ul>
+              <div class="tl-tags">
+                <span>Voice AI agents</span><span>LLM intent detection</span><span>Sentiment analysis</span><span>Call routing</span><span>QA copilot</span><span>On-premise LLMs</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- ILI Digital -->
+          <div class="tl-item" style="--accent: #0aa79c;" data-aos="fade-up">
+            <div class="tl-dot"><i class="bx bx-file-find"></i></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>Data Scientist (Applied AI &amp; LLM Systems)</h3>
+                  <div class="tl-org"><i class="bx bx-buildings"></i> ILI Digital</div>
+                </div>
+                <div class="tl-meta">
+                  <span><i class="bx bx-calendar"></i> May 2024 – Aug 2025</span>
+                  <span><i class="bx bx-map"></i> Onsite (Lahore, Pakistan)</span>
+                </div>
+              </div>
+              <div class="tl-metrics">
+                <div><strong>45% → 89%</strong><span>text-classification accuracy</span></div>
+                <div><strong>800+</strong><span>unstructured documents processed</span></div>
+              </div>
+              <ul>
+                <li>Raised production text-classification accuracy from <strong>45% to 89%</strong> by diagnosing and fixing severe class imbalance in Hugging Face Transformers pipelines; shipped RAG-based content generation.</li>
+                <li>Built document-intelligence pipelines that extract structured data from <strong>800+</strong> unstructured PDF, Word and Excel documents with Azure Document Intelligence, AWS Textract and custom Python parsers.</li>
+                <li>Designed RAG services with <strong>GPT-4o</strong> and OpenAI embeddings over PGVector and Azure Cosmos DB, with query rewriting, FastAPI backends, React front ends and WebSocket streaming.</li>
+                <li>Architected multi-agent workflows with <strong>LangGraph and AWS Bedrock Agents</strong> on Lambda (task decomposition, memory, tool coordination) and presented solution designs and demos to clients.</li>
+              </ul>
+              <div class="tl-tags">
+                <span>Hugging Face Transformers</span><span>GPT-4o</span><span>RAG</span><span>PGVector</span><span>Azure Cosmos DB</span><span>Azure Document Intelligence</span><span>AWS Textract</span><span>LangGraph</span><span>AWS Bedrock Agents</span><span>FastAPI</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- CognoRise -->
+          <div class="tl-item" style="--accent: #6f42c1;" data-aos="fade-up">
+            <div class="tl-dot"><i class="bx bx-chip"></i></div>
+            <div class="tl-card">
+              <div class="tl-head">
+                <div>
+                  <h3>Data Scientist Intern</h3>
+                  <div class="tl-org"><i class="bx bx-buildings"></i> CognoRise InfoTech</div>
+                </div>
+                <div class="tl-meta">
+                  <span><i class="bx bx-calendar"></i> Jan 2024 – Apr 2024</span>
+                </div>
+              </div>
+              <ul>
+                <li>Built a full-stack RAG document Q&amp;A system: embedding pipeline, PGVector semantic search and a FastAPI/SQLAlchemy backend on PostgreSQL.</li>
+              </ul>
+              <div class="tl-tags">
+                <span>RAG</span><span>PGVector</span><span>FastAPI</span><span>SQLAlchemy</span><span>PostgreSQL</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Education -->
+          <div class="tl-item tl-edu" style="--accent: #d99a00;" data-aos="fade-up">
+            <div class="tl-dot"><i class="bx bxs-graduation"></i></div>
+            <div class="tl-card">
+              <div class="tl-label">Education</div>
+              <div class="tl-head">
+                <div>
+                  <h3>BS in Information Technology</h3>
+                  <div class="tl-org"><i class="bx bx-buildings"></i> Bahauddin Zakariya University (BZU)</div>
+                </div>
+                <div class="tl-meta">
+                  <span><i class="bx bx-calendar"></i> Sep 2020 – Jul 2024</span>
+                  <span><i class="bx bx-map"></i> Multan, Pakistan</span>
+                </div>
+              </div>
+              <div class="tl-group">
+                <h5><i class="bx bx-plus-medical"></i> Final Year Project: MediFlow, an AI-powered clinic operations and patient engagement platform</h5>
+                <ul>
+                  <li>Designed a multi-tenant clinic SaaS with a <strong>FastAPI/PostgreSQL</strong> REST backend, authentication, RBAC and dashboards for administrators, doctors and receptionists (patient CRM, scheduling, operational analytics).</li>
+                  <li>Added an NLP virtual assistant for patient inquiries and booking, ML for no-show prediction, sentiment analysis and scheduling recommendations, and async jobs for email/SMS reminders and calendar sync.</li>
+                </ul>
+              </div>
+              <div class="tl-tags">
+                <span>Python</span><span>FastAPI</span><span>React.js</span><span>PostgreSQL</span><span>Machine Learning</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section><!-- End Experience Section -->
 
 <!-- ======= Tools Section ======= -->
 <section id="facts" class="facts py-5">
@@ -554,7 +771,7 @@
           <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100" style="margin-top:22px;">
             <div class="icon-box iconbox-blue">
               <picture>
-                <img src="assets/img/pyhrm.png" class = "pyhrmicon">
+                <img src="assets/img/pyhrm.png" alt="PyHRM icon" class = "pyhrmicon">
               </picture> 
               <h4>PyHRM</h4>
               <p>PyHRM is a Python library for processing DNA melting signals, extracting features like melting temperatures, peak points, and peak area. It offers visualization and filtering for accurate peak detection.</p>
@@ -566,7 +783,7 @@
           <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100" style="margin-top:22px;">
             <div class="icon-box iconbox-blue">
               <picture>
-                <img src="assets/img/logo_E.png" class = "extractoricon">
+                <img src="assets/img/logo_E.png" alt="Extractor icon" class = "extractoricon">
               </picture> 
               <h4>Extractor</h4>
               <p>A lightweight simple GUI-based application that extracts '.rex' files from the Qiagen's Rotor-Gene Q Software to the necessary '.xls' file. </p>
@@ -576,7 +793,7 @@
           <div class="col-lg-4 col-md-6 d-flex align-items-stretch" data-aos="zoom-in" data-aos-delay="100" style="margin-top:22px;">
             <div class="icon-box iconbox-blue">
               <picture>
-                <img src="assets/img/MCI.png" class = "mciicon">
+                <img src="assets/img/MCI.png" alt="Image caption generator icon" class = "mciicon">
               </picture> 
               <h4>Meltcurve Interpreter</h4>
               <p> Interactive Web application for classifying PCR products through data upload and retrieval from SQL database, with features such as Visualization,
@@ -599,9 +816,9 @@
     
         <div class="row justify-content-center">
           <div class="col-lg-8 text-center">
-            <img src="assets/img/portfolio/Coursera.jpg" alt="Certificate Image" class="img-fluid rounded shadow mb-3" style="max-height: 700px;">
+            <img src="assets/img/portfolio/Coursera-1600.jpg" loading="lazy" alt="Coursera certificate" class="img-fluid rounded shadow mb-3" style="max-height: 700px;">
             <br>
-            <a href="assets/img/portfolio/Coursera.jpg" target="_blank" class="btn btn-primary mt-2">View Full Image</a>
+            <a href="assets/img/portfolio/Coursera.jpg" target="_blank" rel="noopener noreferrer" class="btn btn-primary mt-2">View Full Image</a>
           </div>
         </div>
     
@@ -686,7 +903,7 @@
         <div class="info">
           <i class="bi bi-envelope fs-4 mb-1 d-block"></i>
           <h5 class="mb-1">Email</h5>
-          <p class="small mb-0">khanrafaqat608@gmail.com</p>
+          <p class="small mb-0"><a href="mailto:khanrafaqat608@gmail.com">khanrafaqat608@gmail.com</a></p>
         </div>
       </div>
 
@@ -695,7 +912,7 @@
         <div class="info">
           <i class="bi bi-github fs-4 mb-1 d-block"></i>
           <h5 class="mb-1">Github</h5>
-          <p class="small mb-0"><a href="https://github.com/ItsKhan1/" target="_blank">ItsKhan1</a></p>
+          <p class="small mb-0"><a href="https://github.com/ItsKhan1/" target="_blank" rel="noopener noreferrer">ItsKhan1</a></p>
         </div>
       </div>
 
@@ -704,7 +921,7 @@
         <div class="info">
           <i class="bi bi-linkedin fs-4 mb-1 d-block"></i>
           <h5 class="mb-1">LinkedIn</h5>
-          <p class="small mb-0"><a href="https://www.linkedin.com/in/rafaqatkhan/" target="_blank">rafaqatkhan</a></p>
+          <p class="small mb-0"><a href="https://www.linkedin.com/in/rafaqatkhan/" target="_blank" rel="noopener noreferrer">rafaqatkhan</a></p>
         </div>
       </div>
 
@@ -713,7 +930,7 @@
         <div class="info">
           <i class="bi bi-phone fs-4 mb-1 d-block"></i>
           <h5 class="mb-1">Call</h5>
-          <p class="small mb-0">+92 0330 6923830</p>
+          <p class="small mb-0"><a href="tel:+923306923830">+92 330 6923830</a></p>
         </div>
       </div>
 
@@ -760,12 +977,12 @@
 <footer id="footer">
   <div class="container text-center">
     <h3>Rafaqat Khan</h3>
-    <p>Data Scientist</p>
+    <p>Senior Full-Stack AI Engineer · AI Solution Architect</p>
     <div class="copyright">
-      &copy; Copyright <strong><span>Rafaqat Khan</span></strong>. All Rights Reserved
+      &copy; 2026 <strong><span>Rafaqat Khan</span></strong>. All Rights Reserved
     </div>
     <div class="credits">
-      Designed by <a href="https://bootstrapmade.com/" target="_blank">BootstrapMade</a>
+      Designed by <a href="https://bootstrapmade.com/" target="_blank" rel="noopener noreferrer">BootstrapMade</a>
     </div>
   </div>
 </footer>
@@ -786,7 +1003,6 @@
 <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
 <script src="assets/vendor/typed.js/typed.min.js"></script>
 <script src="assets/vendor/waypoints/noframework.waypoints.js"></script>
-<script src="assets/vendor/php-email-form/validate.js"></script>
 <script src="assets/js/main.js"></script>
 </body>
 
